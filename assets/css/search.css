@@ -1,0 +1,33 @@
+/* Local Tab Search Styling */
+.search-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.search-wrapper i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.tab-search {
+    width: 100%;
+    padding: 12px 20px 12px 45px !important;
+    background: #f8fafc;
+    border: 2px solid #f1f5f9;
+    border-radius: 12px !important;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.tab-search:focus {
+    background: white;
+    border-color: #1d4ed8;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.1);
+    outline: none;
+}

@@ -1,0 +1,36 @@
+# OS artifacts
+nul
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor cruft
+.vscode/
+.idea/
+*.swp
+~$*
+*.log
+*.docx
+
+_request_log.txt
+
+# Server-only mail credentials
+includes/mail_config.php
+
+# Temporary attendance report files
+uploads/attendance_reports/
+
+# Keep local session state and database exports out of GitHub history.
+/.xvie-sessions/
+/_archive/
+/Results/
+/_scratch_*
+/catpt_corrected_db.sql
+/catpt_full_replace.sql
+/empty_online_db.sql
+/tools/illegal_registration_accounts.json
+/tools/notice_send_log.csv
+/tools/remove_flagged_accounts.sql
+/tools/
+/uploads/*
+!/uploads/.htaccess

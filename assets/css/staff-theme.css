@@ -1,0 +1,274 @@
+/* CATUC Staff Theme — white surfaces + deep green identity.
+   Loaded LAST on staff pages so these rules win over staff-dashboard.css.
+   Principles: one primary green, generous whitespace, 10px radii,
+   subtle borders + shadows, clear nav hierarchy. */
+
+:root {
+  --st-green-950: #0a3d29;
+  --st-green-900: #0e5c3f;
+  --st-green-700: #12805a;
+  --st-green-600: #16a34a;
+  --st-green-100: #dcfce7;
+  --st-green-50: #f0fdf4;
+  --st-ink: #1e293b;
+  --st-muted: #64748b;
+  --st-faint: #94a3b8;
+  --st-line: #e2e8f0;
+  --st-bg: #f4f8f5;
+  --st-card: #ffffff;
+  --st-radius: 12px;
+  --st-shadow: 0 1px 3px rgba(10, 61, 41, 0.08), 0 4px 14px rgba(10, 61, 41, 0.06);
+}
+
+/* ---------- App frame ---------- */
+body {
+  background: var(--st-bg) !important;
+  color: var(--st-ink);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif !important;
+}
+
+.main-content {
+  background: var(--st-bg) !important;
+  padding: 28px !important;
+}
+
+/* ---------- Sidebar: clean white, green accents ---------- */
+.sidebar {
+  background: #ffffff !important;
+  width: 262px !important;
+  border-right: 1px solid var(--st-line) !important;
+  box-shadow: 2px 0 12px rgba(10, 61, 41, 0.07);
+}
+
+.sidebar-header {
+  border-bottom: 1px solid var(--st-line) !important;
+  padding: 26px 20px !important;
+  text-align: center;
+}
+
+.staff-avatar {
+  width: 64px !important;
+  height: 64px !important;
+  margin: 0 auto 10px !important;
+  border-radius: 50% !important;
+  background: var(--st-green-50) !important;
+  border: 2px solid var(--st-green-100) !important;
+  color: var(--st-green-700) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 1.5rem !important;
+}
+
+.staff-name { color: var(--st-ink) !important; font-weight: 700 !important; font-size: 0.95rem !important; }
+.staff-role {
+  color: var(--st-green-700) !important;
+  font-size: 0.72rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-top: 4px !important;
+}
+
+.sidebar-menu { padding: 14px 12px !important; }
+
+.sidebar-nav-group {
+  color: var(--st-faint);
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  padding: 16px 12px 6px;
+}
+
+.sidebar .menu-item {
+  color: #475569 !important;
+  border-radius: 9px !important;
+  margin: 2px 0 !important;
+  padding: 11px 14px !important;
+  font-weight: 500 !important;
+  font-size: 0.9rem !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  transition: background 0.15s, color 0.15s !important;
+  border-left: 3px solid transparent !important;
+}
+
+.sidebar .menu-item i { width: 20px; text-align: center; opacity: 0.8; color: var(--st-green-700); }
+
+.sidebar .menu-item:hover { background: var(--st-green-50) !important; color: var(--st-green-900) !important; }
+
+.sidebar .menu-item.active {
+  background: var(--st-green-50) !important;
+  color: var(--st-green-900) !important;
+  font-weight: 700 !important;
+  border-left: 3px solid var(--st-green-600) !important;
+  box-shadow: none !important;
+}
+
+.sidebar .menu-item.active i { opacity: 1; color: var(--st-green-700); }
+
+.birthday-sidebar-badge {
+  margin-left: auto;
+  background: #f59e0b;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 800;
+  min-width: 22px;
+  height: 22px;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+}
+
+/* ---------- Welcome + stat cards ---------- */
+.welcome-section {
+  background: var(--st-card) !important;
+  border: 1px solid var(--st-line) !important;
+  border-radius: var(--st-radius) !important;
+  box-shadow: var(--st-shadow) !important;
+  padding: 26px 28px !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.welcome-section::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 5px;
+  background: linear-gradient(180deg, var(--st-green-600), var(--st-green-900));
+}
+
+.welcome-title { font-size: 1.45rem !important; font-weight: 800 !important; color: var(--st-ink) !important; }
+.welcome-title i { color: var(--st-green-600) !important; }
+.welcome-subtitle { color: var(--st-muted) !important; margin-top: 4px !important; }
+
+.quick-stats { display: flex !important; gap: 14px !important; margin-top: 20px !important; flex-wrap: wrap; }
+
+.stat-card {
+  background: var(--st-green-50) !important;
+  border: 1px solid var(--st-green-100) !important;
+  border-radius: var(--st-radius) !important;
+  padding: 16px 22px !important;
+  min-width: 150px;
+  flex: 1;
+}
+
+.stat-card .stat-value { font-size: 1.7rem !important; font-weight: 800 !important; color: var(--st-green-900) !important; }
+.stat-card .stat-label { font-size: 0.75rem !important; color: var(--st-muted) !important; text-transform: uppercase; letter-spacing: 0.06em; margin-top: 2px !important; }
+
+/* ---------- Generic cards ---------- */
+.info-card {
+  background: var(--st-card) !important;
+  border: 1px solid var(--st-line) !important;
+  border-radius: var(--st-radius) !important;
+  box-shadow: var(--st-shadow) !important;
+}
+
+.card-title {
+  color: var(--st-ink) !important;
+  font-weight: 700 !important;
+  font-size: 1.02rem !important;
+}
+
+.card-title > i, .card-title i.fa-users, .card-title i.fa-book-reader,
+.card-title i.fa-poll-h, .section-title i {
+  color: var(--st-green-700) !important;
+}
+
+.section-title { color: var(--st-ink) !important; font-weight: 800 !important; }
+
+/* ---------- Buttons ---------- */
+.btn, button.btn, a.btn {
+  border-radius: 9px !important;
+  font-weight: 600 !important;
+}
+
+.btn-primary, button[name="batch_save_staff_results"], button[name="save_attendance"],
+button[name="upload_material"], button[name="save_announcement"], button[name="change_password"],
+button[name="update_birthday"] {
+  background: var(--st-green-700) !important;
+  border-color: var(--st-green-700) !important;
+  color: #fff !important;
+}
+
+.btn-primary:hover, button[name="batch_save_staff_results"]:hover,
+button[name="save_attendance"]:hover, button[name="upload_material"]:hover {
+  background: var(--st-green-900) !important;
+  border-color: var(--st-green-900) !important;
+}
+
+.btn-secondary, a.btn-secondary {
+  background: #fff !important;
+  border: 1px solid var(--st-line) !important;
+  color: var(--st-ink) !important;
+}
+
+/* ---------- Tables ---------- */
+.data-table thead th {
+  background: var(--st-green-900) !important;
+  color: #fff !important;
+  font-size: 0.75rem !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 12px !important;
+  border: none !important;
+}
+
+.data-table tbody td { border-bottom: 1px solid var(--st-line) !important; padding: 12px !important; }
+.data-table tbody tr:hover { background: var(--st-green-50) !important; }
+
+.table-container {
+  border: 1px solid var(--st-line) !important;
+  border-radius: var(--st-radius) !important;
+  overflow: hidden;
+  background: #fff;
+}
+
+/* ---------- Badges / pills ---------- */
+.badge, .status-badge {
+  border-radius: 999px !important;
+  font-size: 0.75rem !important;
+  font-weight: 700 !important;
+}
+
+.status-pending { background: #fef3c7 !important; color: #92400e !important; }
+.status-complete { background: var(--st-green-100) !important; color: var(--st-green-900) !important; }
+
+/* ---------- Forms ---------- */
+.form-control {
+  border: 1px solid var(--st-line) !important;
+  border-radius: 9px !important;
+  padding: 9px 12px !important;
+}
+
+.form-control:focus {
+  border-color: var(--st-green-600) !important;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15) !important;
+  outline: none !important;
+}
+
+.form-group label { font-weight: 600 !important; color: var(--st-ink) !important; font-size: 0.85rem !important; }
+
+/* ---------- Alerts ---------- */
+.alert-success, .alert.alert-success {
+  background: var(--st-green-50) !important;
+  border: 1px solid var(--st-green-100) !important;
+  color: var(--st-green-900) !important;
+  border-radius: 10px !important;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  .sidebar { width: 230px !important; }
+  .main-content { padding: 20px !important; }
+}
+
+@media (max-width: 768px) {
+  .main-content { margin-left: 0 !important; padding: 16px !important; }
+  .quick-stats { flex-direction: column; }
+  .stat-card { min-width: 0; }
+}

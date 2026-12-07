@@ -1,0 +1,32 @@
+RewriteEngine On
+
+# Baseline browser protections. Enable HSTS only after HTTPS is configured for
+# the entire host and every subdomain.
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(self), microphone=(self), geolocation=()"
+</IfModule>
+
+# Do not expose dotfiles, environment files, backups, or source/config artifacts.
+<FilesMatch "(^\.|\.(env|ini|log|sql|bak|old|orig|swp)$)">
+    Require all denied
+</FilesMatch>
+
+# Canonicalize direct PHP page requests. Leave POST/other methods untouched so
+# form bodies are never discarded by a redirect.
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.php(?:[?\s]) [NC]
+RewriteRule ^(.+)\.php$ /$1 [R=301,L,NE]
+
+# 1. Map 'login' to 'index.php'
+RewriteRule ^login$ index.php [L,QSA]
+
+# 2. Map 'developer/login' specifically
+RewriteRule ^developer/login$ developer/login.php [L,QSA]
+
+# 3. Map extensionless URLs to .php files
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*?)/?$ $1.php [L]

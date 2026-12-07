@@ -1,0 +1,270 @@
+=================================================================================================================================================
+MASTER COURSE LIST - ALL PROGRAMMES (courses repeat once per programme they belong to)
+=================================================================================================================================================
+
+Sorted alphabetically by Course Name, then by Programme.
+Type legend: Core = compulsory | Common = university-wide compulsory | Elective = optional
+
+Course Name                                                 Course Code   Level     Program                                        Type      
+----------------------------------------------------------  ------------  --------  ---------------------------------------------  ----------
+Advanced Computer Networks                                  CNS 3201      Year 3    BSc Computer Networks and Security             Elective  
+Advanced Software Development                               ICT 2109      Year 2    BSc Information and Communication Technology   Elective  
+Advanced Software Development                               ICT 2109      Year 2    BSc Software Engineering                       Elective  
+Algebra and Trigonometry                                    MAT 1106      Year 1    BSc Computer Networks and Security             Core      
+Algebra and Trigonometry                                    MAT 1106      Year 1    BSc Computer Science                           Core      
+Algebra and Trigonometry                                    MAT 1106      Year 1    BSc Information and Communication Technology   Core      
+Algebra and Trigonometry                                    MAT 1106      Year 1    BSc Software Engineering                       Core      
+Algorithms and Data Structures                              CSC 1201      Year 1    BSc Computer Networks and Security             Core      
+Algorithms and Data Structures                              CSC 1201      Year 1    BSc Computer Science                           Core      
+Algorithms and Data Structures                              CSC 1201      Year 1    BSc Information and Communication Technology   Core      
+Algorithms and Data Structures                              CSC 1203      Year 1    BSc Software Engineering                       Core      
+Amazon Web Services (AWS) Certified Solutions Architect     SWE 3204      Year 3    BSc Software Engineering                       Elective  
+Amazon Web Services Developer                               SWE 3203      Year 3    BSc Software Engineering                       Elective  
+Analogue and Digital Communications                         ICT 2202      Year 2    BSc Information and Communication Technology   Core      
+Artificial Intelligence                                     ICT 2102      Year 2    BSc Computer Networks and Security             Core      
+Artificial Intelligence                                     ICT 2102      Year 2    BSc Computer Science                           Core      
+Artificial Intelligence                                     ICT 2102      Year 2    BSc Information and Communication Technology   Core      
+Artificial Intelligence                                     ICT 2102      Year 2    BSc Software Engineering                       Core      
+AWS Certified Solutions Architect                           CNS 3108      Year 3    BSc Computer Networks and Security             Elective  
+Big Data Computing                                          SWE 3202      Year 3    BSc Computer Networks and Security             Elective  
+Big Data Computing                                          SWE 3202      Year 3    BSc Computer Science                           Elective  
+Big Data Computing                                          SWE 3202      Year 3    BSc Information and Communication Technology   Elective  
+Big Data Computing                                          SWE 3202      Year 3    BSc Software Engineering                       Elective  
+Calculus I                                                  MAT 1101      Year 1    BSc Computer Science                           Core      
+Calculus I                                                  MAT 1101      Year 1    BSc Software Engineering                       Core      
+Calculus II                                                 MAT 1202      Year 1    BSc Computer Science                           Core      
+Calculus II                                                 MAT 1202      Year 1    BSc Software Engineering                       Core      
+Catholic Social Teaching                                    PHI 2021      Year 2    BSc Computer Networks and Security             Common    
+Catholic Social Teaching                                    PHI 2021      Year 2    BSc Computer Science                           Common    
+Catholic Social Teaching                                    PHI 2021      Year 2    BSc Information and Communication Technology   Common    
+Catholic Social Teaching                                    PHI 2021      Year 2    BSc Software Engineering                       Common    
+Circuit Theory                                              CNS 1202      Year 1    BSc Computer Networks and Security             Core      
+Circuit Theory                                              CNS 1202      Year 1    BSc Information and Communication Technology   Core      
+Circuit Theory                                              CNS 1202      Year 1    BSc Software Engineering                       Core      
+Cloud Computing                                             ICT 3105      Year 3    BSc Computer Networks and Security             Core      
+Cloud Computing                                             ICT 3105      Year 3    BSc Computer Science                           Core      
+Cloud Computing                                             ICT 3105      Year 3    BSc Information and Communication Technology   Core      
+Cloud Computing                                             ICT 3105      Year 3    BSc Software Engineering                       Core      
+Cloud Computing: Business Case and Technical Models         CNS 3202      Year 3    BSc Computer Networks and Security             Elective  
+Cloud Computing: Business Case and Technical Models         CNS 3202      Year 3    BSc Software Engineering                       Elective  
+Computer Architecture                                       CSC 1203      Year 1    BSc Computer Networks and Security             Core      
+Computer Architecture                                       CSC 1203      Year 1    BSc Computer Science                           Core      
+Computer Architecture                                       CSC 1203      Year 1    BSc Information and Communication Technology   Core      
+Computer Architecture                                       CSC 1206      Year 1    BSc Software Engineering                       Core      
+Computer Forensics and Investigations                       CNS 3203      Year 3    BSc Computer Networks and Security             Elective  
+Computer Forensics and Investigations                       CNS 3203      Year 3    BSc Computer Science                           Elective  
+Computer Forensics and Investigations                       CNS 3203      Year 3    BSc Information and Communication Technology   Elective  
+Computer Forensics and Investigations                       CNS 3204      Year 3    BSc Software Engineering                       Elective  
+Computer Hacking and Forensic Investigator                  CNS 3103      Year 3    BSc Computer Networks and Security             Core      
+Computer Mathematics                                        MAT 1105      Year 1    BSc Computer Networks and Security             Core      
+Computer Mathematics                                        MAT 1105      Year 1    BSc Information and Communication Technology   Core      
+Computer Networking                                         CSC 1204      Year 1    BSc Computer Networks and Security             Core      
+Computer Networking                                         CSC 1204      Year 1    BSc Computer Science                           Core      
+Computer Networking                                         CSC 1204      Year 1    BSc Information and Communication Technology   Core      
+Computer Networking                                         CSC 1207      Year 1    BSc Software Engineering                       Core      
+Cryptography and Security Mechanisms                        CNS 3101      Year 3    BSc Computer Networks and Security             Core      
+Cryptography and Security Mechanisms                        SWE 3101      Year 3    BSc Software Engineering                       Core      
+CSC Project                                                 CSC 2105      Year 2    BSc Computer Science                           Core      
+Cyber Security Fundamentals                                 CNS 2101      Year 2    BSc Computer Networks and Security             Core      
+Cyber Security Fundamentals                                 CNS 2101      Year 2    BSc Computer Science                           Core      
+Cyber Security Fundamentals                                 CNS 2101      Year 2    BSc Information and Communication Technology   Core      
+Cyber Security Fundamentals                                 CNS 2101      Year 2    BSc Software Engineering                       Core      
+Data Communication                                          CNS 2102      Year 2    BSc Computer Networks and Security             Core      
+Data Visualisation and Visual Analytics                     CSC 1206      Year 1    BSc Computer Science                           Core      
+Data Visualisation and Visual Analytics                     CSC 1206      Year 1    BSc Information and Communication Technology   Core      
+Database Design and Management                              CSC 2104      Year 2    BSc Computer Networks and Security             Core      
+Database Design and Management                              CSC 2103      Year 2    BSc Computer Science                           Core      
+Database Design and Management Systems                      CSC 2103      Year 2    BSc Software Engineering                       Core      
+Database Management Systems                                 ICT 2201      Year 2    BSc Information and Communication Technology   Core      
+Design Patterns                                             SWE 2204      Year 2    BSc Software Engineering                       Core      
+Digital Circuit Systems                                     CSC 3106      Year 3    BSc Computer Science                           Elective  
+Digital Electronics and Logic Design                        SWE 2105      Year 2    BSc Software Engineering                       Elective  
+Digital Image Processing                                    ICT 3107      Year 3    BSc Information and Communication Technology   Core      
+Digital Modulation and Coding                               ICT 3207      Year 3    BSc Computer Science                           Elective  
+Digital Modulation and Coding                               ICT 2106      Year 2    BSc Information and Communication Technology   Core      
+Digitalisation and Innovation for Sustainable Development   ICT 3203      Year 3    BSc Information and Communication Technology   Elective  
+Discrete Mathematics                                        MAT 1203      Year 1    BSc Computer Science                           Core      
+Discrete Mathematics                                        MAT 1203      Year 1    BSc Information and Communication Technology   Core      
+Discrete Mathematics                                        MAT 1203      Year 1    BSc Software Engineering                       Core      
+Discrete Probability and Statistics                         CSC 3104      Year 3    BSc Computer Science                           Elective  
+Discrete Structures                                         CSC 1103      Year 1    BSc Computer Science                           Core      
+Distributed Systems                                         CSC 2202      Year 2    BSc Computer Networks and Security             Core      
+Distributed Systems                                         CSC 2202      Year 2    BSc Computer Science                           Core      
+Distributed Systems                                         CSC 2202      Year 2    BSc Information and Communication Technology   Core      
+Distributed Systems                                         CSC 2202      Year 2    BSc Software Engineering                       Core      
+E-Business and E-Marketing                                  MKT 2208      Year 2    BSc Computer Networks and Security             Core      
+E-Business and E-Marketing                                  MKT 2208      Year 2    BSc Computer Science                           Core      
+E-Business and E-Marketing                                  MKT 2208      Year 2    BSc Information and Communication Technology   Core      
+E-Business and E-Marketing                                  MKT 2208      Year 2    BSc Software Engineering                       Core      
+Elements of Software Construction                           SWE 2201      Year 2    BSc Software Engineering                       Core      
+Embedded Systems Design                                     SWE 3103      Year 3    BSc Software Engineering                       Core      
+Endpoint Security                                           CNS 1203      Year 1    BSc Computer Networks and Security             Core      
+Enterprise Networking, Security and Automation              CNS 2202      Year 2    BSc Computer Networks and Security             Core      
+Enterprise Networking, Security and Automation              CSC 2101      Year 2    BSc Computer Science                           Core      
+Entrepreneurship                                            MGT 2209      Year 2    BSc Computer Networks and Security             Core      
+Entrepreneurship                                            MGT 2209      Year 2    BSc Computer Science                           Core      
+Entrepreneurship                                            MGT 2209      Year 2    BSc Information and Communication Technology   Core      
+Entrepreneurship                                            MGT 2209      Year 2    BSc Software Engineering                       Core      
+Ethical Hacking and Countermeasures Fundamentals            CNS 3104      Year 3    BSc Computer Networks and Security             Core      
+Ethical Hacking and Countermeasures Fundamentals            CNS 3104      Year 3    BSc Computer Science                           Elective  
+Final Year Project                                          CNS 3208      Year 3    BSc Computer Networks and Security             Core      
+Final Year Project                                          ICT 3208      Year 3    BSc Information and Communication Technology   Core      
+Final Year Project II                                       CSC 3208      Year 3    BSc Computer Science                           Core      
+Final Year Project II                                       SWE 3208      Year 3    BSc Software Engineering                       Core      
+Functional French I                                         FRE 1013      Year 1    BSc Computer Networks and Security             Common    
+Functional French I                                         FRE 1013      Year 1    BSc Computer Science                           Common    
+Functional French I                                         FRE 1013      Year 1    BSc Information and Communication Technology   Common    
+Functional French I                                         FRE 1013      Year 1    BSc Software Engineering                       Common    
+Functional French II                                        FRE 1021      Year 1    BSc Computer Networks and Security             Common    
+Functional French II                                        FRE 1021      Year 1    BSc Computer Science                           Common    
+Functional French II                                        FRE 1021      Year 1    BSc Information and Communication Technology   Common    
+Functional French II                                        FRE 1021      Year 1    BSc Software Engineering                       Common    
+Fundamentals of Computing                                   CNS 1102      Year 1    BSc Computer Networks and Security             Core      
+Fundamentals of Computing                                   CNS 1102      Year 1    BSc Computer Science                           Core      
+Fundamentals of Computing                                   CNS 1102      Year 1    BSc Information and Communication Technology   Core      
+Fundamentals of Computing                                   CNS 1102      Year 1    BSc Software Engineering                       Core      
+Fundamentals of Data Mining                                 CSC 3103      Year 3    BSc Computer Networks and Security             Elective  
+Fundamentals of Data Mining                                 CSC 3103      Year 3    BSc Computer Science                           Core      
+Fundamentals of Data Mining                                 CSC 3103      Year 3    BSc Software Engineering                       Core      
+Fundamentals of Programming I                               CSC 1102      Year 1    BSc Computer Networks and Security             Core      
+Fundamentals of Programming I                               CSC 1102      Year 1    BSc Computer Science                           Core      
+Fundamentals of Programming I                               CSC 1102      Year 1    BSc Information and Communication Technology   Core      
+Fundamentals of Programming I                               CSC 1102      Year 1    BSc Software Engineering                       Core      
+Fundamentals of Programming II                              CSC 1202      Year 1    BSc Computer Networks and Security             Core      
+Fundamentals of Programming II                              CSC 1202      Year 1    BSc Computer Science                           Core      
+Fundamentals of Programming II                              CSC 1202      Year 1    BSc Information and Communication Technology   Core      
+Fundamentals of Programming II                              ICT 1202      Year 1    BSc Software Engineering                       Core      
+Fundamentals of Robotics                                    SWE 2203      Year 2    BSc Software Engineering                       Core      
+Graphics Design and Digital Imaging                         ICT 3206      Year 3    BSc Computer Networks and Security             Elective  
+Graphics Design and Digital Imaging                         ICT 3206      Year 3    BSc Computer Science                           Elective  
+Graphics Design and Digital Imaging                         ICT 3206      Year 3    BSc Information and Communication Technology   Elective  
+Graphics Design and Digital Imaging                         ICT 3206      Year 3    BSc Software Engineering                       Elective  
+Human-Computer Interaction                                  ICT 3205      Year 3    BSc Computer Networks and Security             Elective  
+Human-Computer Interaction                                  ICT 3205      Year 3    BSc Computer Science                           Elective  
+Human-Computer Interaction                                  ICT 3205      Year 3    BSc Information and Communication Technology   Elective  
+Human-Computer Interaction                                  ICT 3205      Year 3    BSc Software Engineering                       Elective  
+ICT Laws and Ethics                                         ICT 3201      Year 3    BSc Computer Networks and Security             Core      
+ICT Laws and Ethics                                         ICT 3201      Year 3    BSc Computer Science                           Core      
+ICT Laws and Ethics                                         ICT 3201      Year 3    BSc Information and Communication Technology   Core      
+ICT Laws and Ethics                                         ICT 3201      Year 3    BSc Software Engineering                       Core      
+Implementation, Testing and Maintenance of Software Systems  CSC 2205      Year 2    BSc Computer Science                           Core      
+Industrial Management                                       ICT 3101      Year 3    BSc Information and Communication Technology   Core      
+Information Retrieval                                       CNS 3105      Year 3    BSc Computer Networks and Security             Elective  
+Information Retrieval                                       CNS 3105      Year 3    BSc Computer Science                           Core      
+Information Security Challenges in Smart Computing          CNS 3106      Year 3    BSc Computer Networks and Security             Elective  
+Information Security Fundamentals                           CNS 1101      Year 1    BSc Computer Networks and Security             Core      
+Information Theory                                          ICT 1103      Year 1    BSc Computer Science                           Core      
+Information Theory                                          ICT 1103      Year 1    BSc Information and Communication Technology   Core      
+Information Theory                                          ICT 1103      Year 1    BSc Software Engineering                       Core      
+Interaction Programming and Dynamic Web                     ICT 2108      Year 2    BSc Information and Communication Technology   Elective  
+Internet of Things                                          CSC 3102      Year 3    BSc Computer Science                           Core      
+Internet Security and Privacy                               ICT 2203      Year 2    BSc Computer Networks and Security             Core      
+Internet Security and Privacy                               ICT 2203      Year 2    BSc Computer Science                           Core      
+Internet Security and Privacy                               ICT 2203      Year 2    BSc Information and Communication Technology   Core      
+Internet Security and Privacy                               ICT 2203      Year 2    BSc Software Engineering                       Core      
+Internship                                                  CNS 2204      Year 2    BSc Computer Networks and Security             Core      
+Internship                                                  CSC 1206      Year 2    BSc Computer Science                           Core      
+Internship                                                  ICT 2205      Year 2    BSc Information and Communication Technology   Core      
+Internship                                                  SWE 2203      Year 2    BSc Software Engineering                       Core      
+Introduction to Computer Graphics                           CSC 2203      Year 2    BSc Computer Networks and Security             Core      
+Introduction to Computer Graphics                           CSC 2203      Year 2    BSc Computer Science                           Core      
+Introduction to Computer Science                            CSC 1101      Year 1    BSc Computer Science                           Core      
+Introduction to Digital Electronics                         ICT 1102      Year 1    BSc Computer Networks and Security             Core      
+Introduction to Digital Electronics                         ICT 1102      Year 1    BSc Computer Science                           Core      
+Introduction to Digital Electronics                         ICT 1102      Year 1    BSc Information and Communication Technology   Core      
+Introduction to Digital Electronics                         ICT 1102      Year 1    BSc Software Engineering                       Core      
+Introduction to Information Systems                         ICT 1201      Year 1    BSc Computer Networks and Security             Core      
+Introduction to Information Systems                         ICT 1201      Year 1    BSc Computer Science                           Core      
+Introduction to Information Systems                         ICT 1201      Year 1    BSc Information and Communication Technology   Core      
+Introduction to Information Systems                         ICT 1201      Year 1    BSc Software Engineering                       Core      
+Introduction to Information Technology                      ICT 1101      Year 1    BSc Computer Networks and Security             Core      
+Introduction to Information Technology                      ICT 1101      Year 1    BSc Computer Science                           Core      
+Introduction to Information Technology                      ICT 1101      Year 1    BSc Information and Communication Technology   Core      
+Introduction to Information Technology                      ICT 1101      Year 1    BSc Software Engineering                       Core      
+Introduction to Microprocessors                             SWE 2103      Year 2    BSc Computer Networks and Security             Core      
+Introduction to Microprocessors                             SWE 2103      Year 2    BSc Software Engineering                       Elective  
+Introduction to Software Engineering                        SWE 2101      Year 2    BSc Computer Networks and Security             Core      
+Introduction to Software Engineering                        SWE 2101      Year 2    BSc Computer Science                           Core      
+Introduction to Software Engineering                        SWE 2101      Year 2    BSc Information and Communication Technology   Core      
+Introduction to Software Engineering                        SWE 2101      Year 2    BSc Software Engineering                       Core      
+Leading People and Organisations in Different Settings      ICT 3204      Year 3    BSc Information and Communication Technology   Elective  
+Machine Learning                                            CSC 2104      Year 2    BSc Computer Science                           Core      
+Machine Learning                                            CSC 2104      Year 2    BSc Software Engineering                       Core      
+Mobile Application Development                              ICT 3104      Year 3    BSc Computer Networks and Security             Core      
+Mobile Application Development                              ICT 3104      Year 3    BSc Computer Science                           Core      
+Mobile Application Development                              ICT 3104      Year 3    BSc Information and Communication Technology   Core      
+Mobile Application Development                              ICT 3104      Year 3    BSc Software Engineering                       Core      
+Mobile Technology                                           ICT 2204      Year 2    BSc Information and Communication Technology   Core      
+Multimedia Technology                                       CSC 3105      Year 3    BSc Computer Science                           Elective  
+Multimedia Technology                                       CSC 3105      Year 3    BSc Information and Communication Technology   Core      
+Multimedia Technology                                       CSC 3105      Year 3    BSc Software Engineering                       Core      
+Network Management Systems                                  CNS 2104      Year 2    BSc Computer Networks and Security             Core      
+Network Programming                                         ICT 3106      Year 3    BSc Information and Communication Technology   Core      
+Networks and Communication                                  CSC 2102      Year 2    BSc Information and Communication Technology   Core      
+Networks and Communication Technology                       CSC 2102      Year 2    BSc Computer Science                           Core      
+Networks and Communication Technology                       CSC 2101      Year 2    BSc Software Engineering                       Core      
+Object-Oriented Programming                                 CSC 1205      Year 1    BSc Computer Science                           Core      
+Operating Systems                                           CSC 2201      Year 2    BSc Computer Networks and Security             Core      
+Operating Systems                                           CSC 2201      Year 2    BSc Computer Science                           Core      
+Operating Systems                                           CSC 2201      Year 2    BSc Information and Communication Technology   Core      
+Operating Systems                                           CSC 2201      Year 2    BSc Software Engineering                       Core      
+Operations Research                                         ICT 3207      Year 3    BSc Computer Networks and Security             Elective  
+Operations Research                                         ICT 3207      Year 3    BSc Information and Communication Technology   Elective  
+Organisational Behaviour                                    MGT 2109      Year 2    BSc Information and Communication Technology   Elective  
+Organisational Behaviour                                    MGT 2109      Year 2    BSc Software Engineering                       Elective  
+Penetration Testing and Ethical Hacking                     CNS 2203      Year 2    BSc Computer Networks and Security             Core      
+Probability Theory and Statistics                           MAT 2105      Year 2    BSc Information and Communication Technology   Elective  
+Programming Languages and Paradigms                         CSC 2204      Year 2    BSc Computer Science                           Core      
+Project in Information and Communication Technology         ICT 2105      Year 2    BSc Information and Communication Technology   Core      
+Project Management: Leadership and Control                  ICT 3106      Year 3    BSc Computer Networks and Security             Elective  
+Project Management: Leadership and Control                  ICT 3202      Year 3    BSc Information and Communication Technology   Elective  
+Relational Database Design                                  ICT 2104      Year 2    BSc Information and Communication Technology   Core      
+Research Methodology and Technical Writing                  CSC 3101      Year 3    BSc Computer Networks and Security             Core      
+Research Methodology and Technical Writing                  CSC 3101      Year 3    BSc Computer Science                           Core      
+Research Methodology and Technical Writing                  CSC 3101      Year 3    BSc Information and Communication Technology   Core      
+Research Methodology and Technical Writing                  CSC 3101      Year 3    BSc Software Engineering                       Core      
+Secure Coding                                               CNS 1201      Year 1    BSc Computer Networks and Security             Core      
+Secure Scripting and Business Applications                  CNS 2201      Year 2    BSc Computer Networks and Security             Core      
+Sensors and Actuators                                       SWE 2104      Year 2    BSc Software Engineering                       Elective  
+Server Technologies                                         CNS 2103      Year 2    BSc Computer Networks and Security             Core      
+Server Technologies                                         CNS 2103      Year 2    BSc Information and Communication Technology   Elective  
+Server Technologies                                         CNS 2103      Year 2    BSc Software Engineering                       Elective  
+Signal Processing                                           ICT 3103      Year 3    BSc Computer Networks and Security             Core      
+Signal Processing                                           ICT 3103      Year 3    BSc Information and Communication Technology   Core      
+Signal Processing                                           ICT 3103      Year 3    BSc Software Engineering                       Core      
+Social Networks                                             CSC 3201      Year 3    BSc Computer Science                           Elective  
+Software Configuration Management                           SWE 3102      Year 3    BSc Software Engineering                       Core      
+Software Engineering and DevOps                             SWE 3204      Year 3    BSc Software Engineering                       Elective  
+Software Project Management                                 SWE 3104      Year 3    BSc Software Engineering                       Elective  
+Software Requirement Engineering                            SWE 2102      Year 2    BSc Software Engineering                       Core      
+Software Testing and Quality Assurance                      SWE 2202      Year 2    BSc Software Engineering                       Core      
+Switching, Routing and Wireless Essentials                  CNS 3102      Year 3    BSc Computer Networks and Security             Core      
+Systems Analysis and Design                                 ICT 2101      Year 2    BSc Computer Networks and Security             Core      
+Systems Analysis and Design                                 ICT 2101      Year 2    BSc Information and Communication Technology   Core      
+Systems Analysis and Design                                 ICT 2101      Year 2    BSc Software Engineering                       Core      
+The Human Person                                            PHI 1011      Year 1    BSc Computer Networks and Security             Common    
+The Human Person                                            PHI 1011      Year 1    BSc Computer Science                           Common    
+The Human Person                                            PHI 1011      Year 1    BSc Information and Communication Technology   Common    
+The Human Person                                            PHI 1011      Year 1    BSc Software Engineering                       Common    
+Use of English I                                            ENG 1012      Year 1    BSc Computer Networks and Security             Common    
+Use of English I                                            ENG 1012      Year 1    BSc Computer Science                           Common    
+Use of English I                                            ENG 1012      Year 1    BSc Information and Communication Technology   Common    
+Use of English I                                            ENG 1012      Year 1    BSc Software Engineering                       Common    
+Use of English II                                           ENG 1022      Year 1    BSc Computer Networks and Security             Common    
+Use of English II                                           ENG 1022      Year 1    BSc Computer Science                           Common    
+Use of English II                                           ENG 1022      Year 1    BSc Information and Communication Technology   Common    
+Use of English II                                           ENG 1022      Year 1    BSc Software Engineering                       Common    
+Web Application Development                                 CNS 3107      Year 3    BSc Computer Networks and Security             Elective  
+Web Application Development                                 CNS 3107      Year 3    BSc Information and Communication Technology   Core      
+Web Programming                                             SWE 3103      Year 3    BSc Computer Science                           Elective  
+Web Technology                                              ICT 2103      Year 2    BSc Computer Networks and Security             Core      
+Web Technology                                              ICT 2103      Year 2    BSc Computer Science                           Core      
+Web Technology                                              ICT 2103      Year 2    BSc Information and Communication Technology   Core      
+Web Technology                                              ICT 2103      Year 2    BSc Software Engineering                       Core      
+Wireless Systems                                            ICT 3102      Year 3    BSc Computer Networks and Security             Core      
+Wireless Systems                                            ICT 3102      Year 3    BSc Computer Science                           Core      
+Wireless Systems                                            ICT 3102      Year 3    BSc Information and Communication Technology   Core      
+Wireless Systems                                            ICT 3102      Year 3    BSc Software Engineering                       Core      
+----------------------------------------------------------  ------------  --------  ---------------------------------------------  ----------
+Total rows: 258  (unique programme-course combinations; a course used by
+multiple programmes appears once per programme)

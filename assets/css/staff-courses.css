@@ -1,0 +1,1537 @@
+/* ============================================================
+   Staff Courses & Attendance Styles
+   ============================================================ */
+
+/* --- Courses Container --- */
+.courses-container {
+    padding: 24px 32px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.courses-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.courses-header h2 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: #1e293b;
+    margin: 0 0 6px;
+}
+
+.courses-header h2 i {
+    color: #4f46e5;
+    margin-right: 10px;
+}
+
+.courses-subtitle {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.courses-filter-form {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.filter-group {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.filter-group label {
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #475569;
+    white-space: nowrap;
+}
+
+.filter-group select {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1.5px solid #e2e8f0;
+    background: white;
+    font-size: 0.85rem;
+    color: #1e293b;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color 0.2s;
+}
+
+.filter-group select:hover {
+    border-color: #4f46e5;
+}
+
+.filter-group select:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+/* --- Toolbar --- */
+.courses-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    gap: 16px;
+}
+
+.search-box {
+    position: relative;
+    flex: 1;
+    max-width: 400px;
+}
+
+.search-box i {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 10px 14px 10px 38px;
+    border-radius: 10px;
+    border: 1.5px solid #e2e8f0;
+    background: white;
+    font-size: 0.9rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.course-count-badge {
+    font-size: 0.85rem;
+    color: #64748b;
+    font-weight: 500;
+    white-space: nowrap;
+    background: #f1f5f9;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+/* --- Course Grid --- */
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+/* --- Course Card --- */
+.course-card {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    text-decoration: none;
+    color: inherit;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+    transition: all 0.3s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.course-card:hover {
+    transform: translateY(-4px);
+    border-color: transparent;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.course-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.course-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+}
+
+.course-code-badge {
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.course-name {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 16px;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.course-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.meta-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    color: #64748b;
+    background: #f8fafc;
+    padding: 5px 10px;
+    border-radius: 8px;
+}
+
+.meta-item i {
+    font-size: 0.75rem;
+    color: #94a3b8;
+}
+
+.course-footer {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.8rem;
+    color: #94a3b8;
+    padding-top: 12px;
+    border-top: 1px solid #f1f5f9;
+    flex-wrap: wrap;
+}
+
+.course-footer i {
+    font-size: 0.7rem;
+}
+
+.footer-sep {
+    color: #e2e8f0;
+    margin: 0 2px;
+}
+
+.course-card-hover {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(79, 70, 229, 0.95), rgba(79, 70, 229, 0.85));
+    color: white;
+    padding: 14px 24px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.course-card:hover .course-card-hover {
+    transform: translateY(0);
+}
+
+.course-card-hover i {
+    font-size: 0.8rem;
+    transition: transform 0.3s ease;
+}
+
+.course-card:hover .course-card-hover i {
+    transform: translateX(4px);
+}
+
+/* --- No Courses --- */
+.no-courses {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 60px 20px;
+    color: #94a3b8;
+}
+
+.no-courses i {
+    font-size: 3rem;
+    margin-bottom: 16px;
+    opacity: 0.4;
+}
+
+.no-courses h3 {
+    color: #64748b;
+    margin: 0 0 8px;
+    font-size: 1.2rem;
+}
+
+.no-courses p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* ============================================================
+   Attendance Page
+   ============================================================ */
+
+.attendance-container {
+    padding: 24px 32px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* --- Course Info Header --- */
+.course-info-header {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    margin-bottom: 24px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.course-info-main {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 16px;
+}
+
+.course-info-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    background: #4f46e515;
+    color: #4f46e5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.course-info-details h2 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 8px;
+}
+
+.course-info-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.badge {
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.badge-code {
+    background: #4f46e515;
+    color: #4f46e5;
+}
+
+.badge-semester {
+    background: #05966915;
+    color: #059669;
+}
+
+.badge-year {
+    background: #d9770615;
+    color: #d97706;
+}
+
+.course-info-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.meta-chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    color: #64748b;
+    background: #f8fafc;
+    padding: 6px 12px;
+    border-radius: 8px;
+}
+
+.meta-chip i {
+    font-size: 0.7rem;
+    color: #94a3b8;
+}
+
+/* --- Attendance Layout --- */
+.attendance-layout {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 24px;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .attendance-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --- Cards --- */
+.card {
+    background: white;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 24px;
+    border-bottom: 1px solid #f1f5f9;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.card-header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.card-header i {
+    color: #4f46e5;
+    font-size: 0.95rem;
+}
+
+.card-header h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+/* --- Date Picker --- */
+.date-picker-form {
+    display: flex;
+    align-items: center;
+}
+
+.date-picker-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #f8fafc;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 6px 12px;
+    transition: border-color 0.2s;
+}
+
+.date-picker-group:focus-within {
+    border-color: #4f46e5;
+}
+
+.date-picker-group i {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+.date-input {
+    border: none;
+    background: transparent;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #1e293b;
+    padding: 4px 0;
+    outline: none;
+    font-family: inherit;
+}
+
+/* --- Attendance Toolbar --- */
+.attendance-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 24px;
+    background: #f8fafc;
+    border-bottom: 1px solid #f1f5f9;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.attendance-summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.summary-total {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+.summary-total i {
+    margin-right: 6px;
+    color: #4f46e5;
+}
+
+.attendance-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.btn-mark {
+    padding: 7px 16px;
+    border-radius: 8px;
+    border: 1.5px solid #e2e8f0;
+    background: white;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-mark[data-status="present"]:hover {
+    background: #059669;
+    color: white;
+    border-color: #059669;
+}
+
+.btn-mark[data-status="absent"]:hover {
+    background: #dc2626;
+    color: white;
+    border-color: #dc2626;
+}
+
+.btn-save {
+    padding: 7px 18px;
+    border-radius: 8px;
+    border: none;
+    background: #4f46e5;
+    color: white;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-save:hover {
+    background: #4338ca;
+}
+
+.btn-save:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.btn-save-large {
+    padding: 12px 24px;
+    font-size: 0.95rem;
+    border-radius: 12px;
+}
+
+/* --- Students Attendance List --- */
+.students-attendance-list {
+    padding: 8px 0;
+}
+
+.program-group {
+    margin: 0;
+}
+
+.program-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background: #f8fafc;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #1e293b;
+    border-bottom: 1px solid #f1f5f9;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.program-header i {
+    color: #4f46e5;
+    font-size: 0.8rem;
+}
+
+.program-count {
+    margin-left: auto;
+    background: #e2e8f0;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    color: #475569;
+}
+
+.student-row {
+    display: flex;
+    align-items: center;
+    padding: 12px 24px;
+    border-bottom: 1px solid #f8fafc;
+    transition: background 0.15s;
+    gap: 12px;
+}
+
+.student-row:hover {
+    background: #f8fafc;
+}
+
+.student-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.student-name {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #1e293b;
+}
+
+.student-matricule {
+    font-size: 0.78rem;
+    color: #94a3b8;
+    margin-top: 2px;
+}
+
+.student-stats {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.att-pct {
+    font-size: 0.78rem;
+    color: #64748b;
+    font-weight: 500;
+    min-width: 48px;
+    text-align: right;
+}
+
+/* --- Toggle Buttons --- */
+.status-toggle {
+    display: flex;
+    gap: 6px;
+    flex-shrink: 0;
+}
+
+.toggle-btn {
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1.5px solid #e2e8f0;
+    background: white;
+    font-size: 0.78rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #64748b;
+}
+
+.toggle-btn i {
+    font-size: 0.7rem;
+}
+
+.toggle-btn:hover {
+    border-color: #cbd5e1;
+    background: #f8fafc;
+}
+
+.toggle-btn.active.present {
+    background: #059669;
+    color: white;
+    border-color: #059669;
+    box-shadow: 0 2px 8px rgba(5, 150, 105, 0.25);
+}
+
+.toggle-btn.active.absent {
+    background: #dc2626;
+    color: white;
+    border-color: #dc2626;
+    box-shadow: 0 2px 8px rgba(220, 38, 38, 0.25);
+}
+
+/* --- Bottom Bar --- */
+.attendance-bottom-bar {
+    padding: 16px 24px;
+    border-top: 1px solid #f1f5f9;
+    text-align: right;
+    background: #f8fafc;
+}
+
+/* --- Empty State --- */
+.empty-state {
+    text-align: center;
+    padding: 60px 24px;
+    color: #94a3b8;
+}
+
+.empty-state i {
+    font-size: 3rem;
+    margin-bottom: 12px;
+    opacity: 0.4;
+}
+
+.empty-state h3 {
+    color: #64748b;
+    margin: 0 0 6px;
+    font-size: 1.1rem;
+}
+
+.empty-state p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* ============================================================
+   Sessions Sidebar
+   ============================================================ */
+
+.sessions-card .card-header {
+    border-bottom-color: #f1f5f9;
+}
+
+.sessions-list {
+    padding: 12px;
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+.empty-sessions {
+    text-align: center;
+    padding: 30px 16px;
+    color: #94a3b8;
+}
+
+.empty-sessions i {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    opacity: 0.3;
+}
+
+.empty-sessions p {
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+.session-card {
+    display: block;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    background: #f8fafc;
+    border: 1.5px solid transparent;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.2s;
+}
+
+.session-card:hover {
+    background: #f1f5f9;
+    border-color: #e2e8f0;
+}
+
+.session-card.active {
+    border-color: #4f46e5;
+    background: #eef2ff;
+}
+
+.session-date {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 10px;
+}
+
+.session-date i {
+    color: #4f46e5;
+    font-size: 0.8rem;
+}
+
+.today-badge {
+    margin-left: auto;
+    background: #059669;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 0.68rem;
+    font-weight: 700;
+}
+
+.session-stats-row {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.session-stat {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.session-stat.present {
+    color: #059669;
+}
+
+.session-stat.absent {
+    color: #dc2626;
+}
+
+.session-stat.total {
+    color: #64748b;
+    margin-left: auto;
+}
+
+.session-stat i {
+    font-size: 0.7rem;
+}
+
+.session-bar {
+    height: 4px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.session-bar-fill {
+    height: 100%;
+    background: #059669;
+    border-radius: 4px;
+    transition: width 0.3s;
+}
+
+/* ============================================================
+   Alert Styles
+   ============================================================ */
+
+.alert {
+    padding: 14px 18px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.alert-success {
+    background: #ecfdf5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+
+.alert-danger {
+    background: #fef2f2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 768px) {
+    .courses-container,
+    .attendance-container {
+        padding: 16px;
+    }
+
+    .courses-header {
+        flex-direction: column;
+    }
+
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .attendance-actions {
+        width: 100%;
+    }
+
+    .btn-mark,
+    .btn-save {
+        flex: 1;
+        justify-content: center;
+    }
+
+    .student-row {
+        flex-wrap: wrap;
+    }
+
+    .status-toggle {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .course-info-main {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .course-info-badges {
+        justify-content: center;
+    }
+
+    .course-info-meta {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .courses-filter-form {
+        width: 100%;
+    }
+
+    .filter-group {
+        flex: 1;
+    }
+
+    .filter-group select {
+        width: 100%;
+    }
+}
+
+/* ============================================================
+   Slim attendance: compact bar + dept tabs + tick buttons
+   ============================================================ */
+
+.slim-course-bar {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 14px 18px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.slim-back {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #f1f5f9;
+    color: #475569;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.slim-back:hover {
+    background: #4f46e5;
+    color: white;
+}
+
+.slim-course-titles {
+    flex: 1;
+    min-width: 0;
+}
+
+.slim-course-titles h2 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+.slim-code {
+    display: inline-block;
+    background: #4f46e515;
+    color: #4f46e5;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 2px 10px;
+    border-radius: 6px;
+    vertical-align: middle;
+    margin-left: 6px;
+}
+
+.course-details {
+    margin-top: 4px;
+    font-size: 0.78rem;
+    color: #64748b;
+}
+
+.course-details summary {
+    cursor: pointer;
+    font-weight: 500;
+    list-style: none;
+}
+
+.course-details summary::-webkit-details-marker {
+    display: none;
+}
+
+.course-details summary:hover {
+    color: #4f46e5;
+}
+
+.course-details .course-info-meta {
+    margin-top: 8px;
+}
+
+/* --- Dept tabs banner --- */
+.dept-tabs {
+    display: flex;
+    gap: 8px;
+    padding: 12px 24px;
+    background: white;
+    border-bottom: 1px solid #f1f5f9;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.dept-tab {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 18px;
+    border-radius: 10px;
+    border: 1.5px solid #e2e8f0;
+    background: #f8fafc;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: #475569;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s;
+}
+
+.dept-tab:hover {
+    border-color: #4f46e5;
+    color: #4f46e5;
+}
+
+.dept-tab.active {
+    background: #4f46e5;
+    border-color: #4f46e5;
+    color: white;
+    box-shadow: 0 2px 8px rgba(79, 70, 229, 0.3);
+}
+
+.dept-count {
+    background: rgba(0, 0, 0, 0.08);
+    padding: 1px 9px;
+    border-radius: 12px;
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.dept-tab.active .dept-count {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.dept-sub {
+    font-size: 0.68rem;
+    font-weight: 600;
+    opacity: 0.85;
+}
+
+.dept-tab-all {
+    background: white;
+}
+
+.dept-panel {
+    padding: 4px 0;
+}
+
+/* --- Compact tick / X buttons --- */
+.tick-btn {
+    width: 40px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border: 1.5px solid #e2e8f0;
+    background: white;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.15s;
+    color: #94a3b8;
+}
+
+.tick-btn:hover {
+    border-color: #cbd5e1;
+    background: #f8fafc;
+}
+
+.tick-btn.active.present {
+    background: #059669;
+    border-color: #059669;
+    color: white;
+    box-shadow: 0 2px 8px rgba(5, 150, 105, 0.3);
+}
+
+.tick-btn.active.absent {
+    background: #dc2626;
+    border-color: #dc2626;
+    color: white;
+    box-shadow: 0 2px 8px rgba(220, 38, 38, 0.3);
+}
+
+.status-toggle {
+    gap: 8px;
+}
+
+/* --- Search --- */
+.att-search {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: white;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 6px 12px;
+}
+
+.att-search i {
+    color: #94a3b8;
+    font-size: 0.75rem;
+}
+
+.att-search input {
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 0.8rem;
+    width: 150px;
+    font-family: inherit;
+    color: #1e293b;
+}
+
+.empty-search {
+    text-align: center;
+    padding: 30px;
+    color: #94a3b8;
+    font-size: 0.85rem;
+}
+
+.empty-search i {
+    font-size: 1.5rem;
+    display: block;
+    margin-bottom: 8px;
+    opacity: 0.4;
+}
+
+.summary-date {
+    margin-left: 8px;
+}
+
+@media (max-width: 768px) {
+    .slim-course-bar {
+        padding: 12px 14px;
+    }
+
+    .dept-tabs {
+        padding: 10px 12px;
+    }
+
+    .att-search {
+        flex: 1;
+        min-width: 140px;
+    }
+
+    .att-search input {
+        width: 100%;
+    }
+
+    .tick-btn {
+        width: 46px;
+        height: 40px;
+    }
+
+    .att-pct {
+        display: none;
+    }
+}
+
+/* ============================================================
+   Mobile fit fixes — no sideways scroll, everything fits 360px
+   ============================================================ */
+
+.attendance-container,
+.attendance-main,
+.attendance-layout,
+.attendance-card {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.attendance-container {
+    overflow-x: clip;
+}
+
+/* Top bar wraps instead of pushing the page sideways */
+.top-bar {
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.top-bar .page-title {
+    min-width: 0;
+    flex: 1 1 auto;
+}
+
+.top-bar .page-title img {
+    display: none;
+}
+
+.top-bar .page-title span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.top-bar .user-actions {
+    gap: 8px;
+    margin-left: 0;
+}
+
+.top-bar .btn {
+    padding: 8px 12px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .attendance-container {
+        padding: 12px;
+    }
+
+    .card {
+        border-radius: 14px;
+    }
+
+    .card-header {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .card-header-left {
+        min-width: 0;
+        flex: 1 1 100%;
+    }
+
+    .card-header-left h3 {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-size: 0.95rem;
+    }
+
+    .date-picker-form {
+        width: 100%;
+    }
+
+    .date-picker-group {
+        width: 100%;
+    }
+
+    .date-picker-group .date-input {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .slim-course-bar {
+        border-radius: 12px;
+    }
+
+    .slim-course-titles h2 {
+        font-size: 0.95rem;
+        overflow-wrap: anywhere;
+    }
+
+    .attendance-layout {
+        gap: 12px;
+    }
+
+    /* Toolbar stacks: summary row, search full row, 2x2 buttons */
+    .attendance-toolbar {
+        padding: 10px 12px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .attendance-summary {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .attendance-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+    }
+
+    .att-search {
+        grid-column: 1 / -1;
+        min-width: 0;
+    }
+
+    .att-search input {
+        min-width: 0;
+    }
+
+    .btn-mark,
+    .btn-save {
+        flex: none;
+        min-width: 0;
+        justify-content: center;
+    }
+
+    .btn-save {
+        grid-column: 1 / -1;
+        justify-content: center;
+    }
+
+    /* Tabs scroll inside the card only, All-tab doesn't push width */
+    .dept-tabs {
+        gap: 6px;
+    }
+
+    .dept-tab {
+        flex-shrink: 0;
+        padding: 7px 12px;
+        font-size: 0.8rem;
+    }
+
+    .dept-tab-all {
+        margin-left: 0;
+    }
+
+    /* Student rows stay on one line, names wrap instead of overflowing */
+    .student-row {
+        flex-wrap: nowrap;
+        padding: 10px 12px;
+        gap: 8px;
+    }
+
+    .student-info {
+        min-width: 0;
+    }
+
+    .student-name {
+        overflow-wrap: anywhere;
+    }
+
+    .student-matricule {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .status-toggle {
+        width: auto;
+        flex-shrink: 0;
+        justify-content: flex-end;
+    }
+
+    .attendance-bottom-bar {
+        padding: 12px;
+    }
+
+    .btn-save-large {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .att-title small {
+        margin-left: 0;
+    }
+
+    .tick-btn {
+        width: 44px;
+        height: 42px;
+    }
+
+    .dept-tab {
+        padding: 6px 10px;
+    }
+}
+
+/* ============================================================
+   Attendance title in top bar + filters dropdown toolbar
+   ============================================================ */
+
+.att-title {
+    gap: 10px;
+}
+
+.title-back {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #f1f5f9;
+    color: #475569;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.title-back:hover {
+    background: #4f46e5;
+    color: white;
+}
+
+.att-title span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.att-title small {
+    font-size: 0.75em;
+    font-weight: 700;
+    color: #4f46e5;
+    background: #4f46e515;
+    padding: 2px 8px;
+    border-radius: 6px;
+    margin-left: 6px;
+    white-space: nowrap;
+}
+
+/* Toolbar becomes a dropdown: toggle + Save on one row, filters collapse */
+.attendance-toolbar {
+    display: block;
+}
+
+.toolbar-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.filter-toggle {
+    padding: 7px 16px;
+    border-radius: 8px;
+    border: 1.5px solid #e2e8f0;
+    background: white;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #475569;
+    transition: all 0.2s;
+}
+
+.filter-toggle:hover {
+    border-color: #4f46e5;
+    color: #4f46e5;
+}
+
+.filter-chev {
+    font-size: 0.65rem;
+    transition: transform 0.2s;
+}
+
+.attendance-toolbar.open .filter-chev {
+    transform: rotate(180deg);
+}
+
+.toolbar-filters {
+    display: none;
+    padding-top: 12px;
+}
+
+.attendance-toolbar.open .toolbar-filters {
+    display: block;
+}
+
+.toolbar-filters .attendance-summary {
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    .toolbar-top .btn-save {
+        flex-shrink: 0;
+    }
+
+    .toolbar-filters .attendance-actions {
+        margin-top: 0;
+    }
+}
+
+/* ============================================================
+   Attendance top bar: back + course name on ONE line, nothing else.
+   Also hides the floating global menu button on this page only.
+   ============================================================ */
+
+.att-topbar {
+    flex-wrap: nowrap;
+    gap: 10px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+}
+
+.att-topbar .att-title {
+    min-width: 0;
+    flex: 1 1 auto;
+}
+
+body:has(.attendance-container) .menu-toggle {
+    display: none !important;
+}
